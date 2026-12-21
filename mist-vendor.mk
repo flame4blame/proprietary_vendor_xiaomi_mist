@@ -49,12 +49,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/SEC_THN31F_FW_VTP.txt.bin:$(TARGET_COPY_OUT_VENDOR)/etc/SEC_THN31F_FW_VTP.txt.bin \
     vendor/xiaomi/mist/proprietary/vendor/etc/SEC_THN31S_FW_VTP.txt.bin:$(TARGET_COPY_OUT_VENDOR)/etc/SEC_THN31S_FW_VTP.txt.bin \
     vendor/xiaomi/mist/proprietary/vendor/etc/SEC_THN31_FW_VTP.txt.bin:$(TARGET_COPY_OUT_VENDOR)/etc/SEC_THN31_FW_VTP.txt.bin \
-    vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd/QRD_ravelin_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd/QRD_ravelin_acdb_cal.acdb \
-    vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd/QRD_ravelin_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd/QRD_ravelin_workspaceFileXml.qwsp \
+    vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd/QRD_cust_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd/QRD_cust_acdb_cal.acdb \
+    vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd/QRD_cust_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd/QRD_cust_workspaceFileXml.qwsp \
     vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd_ato/QRD_ato_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd_ato/QRD_ato_acdb_cal.acdb \
     vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd_ato/QRD_ato_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd_ato/QRD_ato_workspaceFileXml.qwsp \
-    vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd_cust/QRD_cust_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd_cust/QRD_cust_acdb_cal.acdb \
-    vendor/xiaomi/mist/proprietary/vendor/etc/acdbdata/ravelin_qrd_cust/QRD_cust_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ravelin_qrd_cust/QRD_cust_workspaceFileXml.qwsp \
     vendor/xiaomi/mist/proprietary/vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_ravelin/mixer_paths_ravelin_qrd.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_ravelin/resourcemanager_ravelin_qrd.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/bpf/cameraBpfGpl.o:$(TARGET_COPY_OUT_VENDOR)/etc/bpf/cameraBpfGpl.o \
