@@ -4473,7 +4473,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "fingerprint.goodix_fod",
+    name: "fingerprint.goodix_fod.default",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -4481,7 +4481,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/fingerprint.goodix_fod.so",
+                "proprietary/vendor/lib64/hw/fingerprint.goodix_fod.default.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -4506,7 +4506,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "fingerprint.jiiov",
+    name: "fingerprint.jiiov.default",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -4514,7 +4514,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/fingerprint.jiiov.so",
+                "proprietary/vendor/lib64/hw/fingerprint.jiiov.default.so",
             ],
             shared_libs: [
                 "anc.hal",

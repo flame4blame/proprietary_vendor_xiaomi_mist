@@ -619,8 +619,8 @@ PRODUCT_PACKAGES += \
     anc.hal \
     camera.qcom \
     com.qti.chi.override \
-    fingerprint.goodix_fod \
-    fingerprint.jiiov \
+    fingerprint.goodix_fod.default \
+    fingerprint.jiiov.default \
     libFaceUnlock \
     libMiPhotoFilter \
     libSNPE \
